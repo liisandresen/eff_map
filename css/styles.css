@@ -556,13 +556,7 @@ legend.panel-block__title + * {
     }
     
     .map-summary {
-        width: 8.5rem;
-        padding: 0.5rem;
-        font-size: 0.75rem;
-    }
-
-    .map-summary__pie {
-        width: 5rem;
+        display: none;
     }
 
     .map-panel {
